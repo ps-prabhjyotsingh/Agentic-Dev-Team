@@ -4,6 +4,8 @@ A collection of **38 specialized AI agent prompts** that work together as a coor
 
 **Platform-agnostic** -- works with Claude Code, Warp, Cursor, Windsurf, or any AI coding assistant that supports custom prompts.
 
+> Extends [awesome-claude-agents](https://github.com/vijaythecoder/awesome-claude-agents). See [Credits](#credits).
+
 > **Token notice:** Multi-agent orchestration can consume 10-50k tokens per complex feature. Monitor your usage.
 
 ---
@@ -16,6 +18,7 @@ A collection of **38 specialized AI agent prompts** that work together as a coor
 - [How It Works](#how-it-works)
 - [Creating Custom Agents](#creating-custom-agents)
 - [Community](#community)
+- [Credits](#credits)
 
 ---
 
@@ -401,6 +404,10 @@ tools: Read, Write, Edit, Bash, Grep, Glob, LS
 
 - [Report issues](https://github.com/ps-prabhjyotsingh/WebAgencyAgents/issues)
 - [Share ideas](https://github.com/ps-prabhjyotsingh/WebAgencyAgents/discussions)
+
+## Credits
+
+Based on [awesome-claude-agents](https://github.com/vijaythecoder/awesome-claude-agents) by Vijay Tupakula and contributors (MIT License, Copyright (c) 2024 Awesome Claude Agents Contributors). This version adds five agents (requirements clarifier, project builder, testing specialist, systematic debugger and branch finisher), three skills, mandatory code review after every round of changes, and setup guides for tools beyond Claude Code.
 
 ## License
 
