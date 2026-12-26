@@ -1,8 +1,10 @@
-# Web Agency Agents - AI Development Team
+# Agentic Dev Team - AI Development Team
 
 A collection of **38 specialized AI agent prompts** that work together as a coordinated development team. Each agent has deep domain expertise, structured handoffs, and mandatory human approval gates.
 
 **Platform-agnostic** -- works with Claude Code, Warp, Cursor, Windsurf, or any AI coding assistant that supports custom prompts.
+
+> Extends [awesome-claude-agents](https://github.com/vijaythecoder/awesome-claude-agents). See [Credits](#credits).
 
 > **Token notice:** Multi-agent orchestration can consume 10-50k tokens per complex feature. Monitor your usage.
 
@@ -16,6 +18,7 @@ A collection of **38 specialized AI agent prompts** that work together as a coor
 - [How It Works](#how-it-works)
 - [Creating Custom Agents](#creating-custom-agents)
 - [Community](#community)
+- [Credits](#credits)
 
 ---
 
@@ -28,7 +31,7 @@ A collection of **38 specialized AI agent prompts** that work together as a coor
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/ps-prabhjyotsingh/WebAgencyAgents.git
+git clone https://github.com/ps-prabhjyotsingh/Agentic-Dev-Team.git
 ```
 
 ---
@@ -44,19 +47,19 @@ Claude Code natively supports agent files in `~/.claude/agents/`.
 macOS/Linux:
 ```bash
 mkdir -p ~/.claude/agents
-ln -sf "$(pwd)/WebAgencyAgents/agents/" ~/.claude/agents/WebAgencyAgents
+ln -sf "$(pwd)/Agentic-Dev-Team/agents/" ~/.claude/agents/Agentic-Dev-Team
 ```
 
 Windows (PowerShell):
 ```powershell
 New-Item -Path "$env:USERPROFILE\.claude\agents" -ItemType Directory -Force
-cmd /c mklink /D "$env:USERPROFILE\.claude\agents\WebAgencyAgents" "$(Get-Location)\WebAgencyAgents\agents"
+cmd /c mklink /D "$env:USERPROFILE\.claude\agents\Agentic-Dev-Team" "$(Get-Location)\Agentic-Dev-Team\agents"
 ```
 
 **Option B: Copy (static)**
 ```bash
 mkdir -p ~/.claude/agents
-cp -r WebAgencyAgents/agents ~/.claude/agents/WebAgencyAgents
+cp -r Agentic-Dev-Team/agents ~/.claude/agents/Agentic-Dev-Team
 ```
 
 Verify:
@@ -77,8 +80,8 @@ Add agents as [Rules](https://docs.warp.dev/agents/rules):
 Add agents to `.cursor/rules/`:
 ```bash
 mkdir -p .cursor/rules
-cp WebAgencyAgents/agents/orchestrators/*.md .cursor/rules/
-cp WebAgencyAgents/agents/core/*.md .cursor/rules/
+cp Agentic-Dev-Team/agents/orchestrators/*.md .cursor/rules/
+cp Agentic-Dev-Team/agents/core/*.md .cursor/rules/
 # Add framework-specific agents as needed
 ```
 
@@ -399,9 +402,13 @@ tools: Read, Write, Edit, Bash, Grep, Glob, LS
 
 ## Community
 
-- [Report issues](https://github.com/ps-prabhjyotsingh/WebAgencyAgents/issues)
-- [Share ideas](https://github.com/ps-prabhjyotsingh/WebAgencyAgents/discussions)
+- [Report issues](https://github.com/ps-prabhjyotsingh/Agentic-Dev-Team/issues)
+- [Share ideas](https://github.com/ps-prabhjyotsingh/Agentic-Dev-Team/discussions)
+
+## Credits
+
+Based on [awesome-claude-agents](https://github.com/vijaythecoder/awesome-claude-agents) by Vijay Tupakula and contributors (MIT License, Copyright (c) 2024 Awesome Claude Agents Contributors). This version adds five agents (requirements clarifier, project builder, testing specialist, systematic debugger and branch finisher), three skills, mandatory code review after every round of changes, and setup guides for tools beyond Claude Code.
 
 ## License
 
-MIT License - Use freely in your projects.
+[MIT License](LICENSE) - Use freely in your projects.
